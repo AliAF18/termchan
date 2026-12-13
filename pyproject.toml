@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termchan"
+version = "0.1.0"
+description = "A tiny pixel-art girl who lives in your terminal, follows your mouse and hops between your command lines."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "AliAF"}]
+keywords = [
+    "terminal",
+    "mascot",
+    "pixel-art",
+    "ansi",
+    "cli",
+    "tui",
+    "cute",
+    "terminal-art",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/AliAF18/termchan"
+
+[project.scripts]
+termchan = "termchan:main"
+
+[tool.setuptools]
+py-modules = ["termchan"]
